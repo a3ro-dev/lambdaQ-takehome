@@ -1,0 +1,455 @@
+[
+    {
+        "resume": "ro1",
+        "error_count": 2,
+        "errors": {
+            "YoE": {
+                "expected": "2-3",
+                "predicted": "0.33"
+            },
+            "skills": {
+                "expected": [
+                    "altium designer",
+                    "bom management",
+                    "c++",
+                    "components selection",
+                    "control systems",
+                    "data collection",
+                    "dsp",
+                    "duty cycle",
+                    "electronic circuit design",
+                    "harmonics",
+                    "including",
+                    "kicad",
+                    "magnetic design",
+                    "matlab",
+                    "multisim",
+                    "power electronics",
+                    "processing",
+                    "python",
+                    "thermal considerations",
+                    "verilog"
+                ],
+                "predicted": [
+                    "1 year of experience in components selection and bom management for electrical engineering design projects",
+                    "2 years of experience with software tools for circuit design",
+                    "c++",
+                    "dsp and electronic circuit design",
+                    "duty cycle",
+                    "electrical engineering graduate with a strong understanding of control systems",
+                    "familiar with power electronics",
+                    "harmonics and thermal considerations",
+                    "including",
+                    "magnetic design",
+                    "matlab for data collection and processing",
+                    "multisim and kicad",
+                    "over 3 years of programming experience in python",
+                    "such as altium designer",
+                    "verilog"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro3",
+        "error_count": 2,
+        "errors": {
+            "YoE": {
+                "expected": "1",
+                "predicted": "2.2"
+            },
+            "skills": {
+                "expected": [
+                    "anaconda",
+                    "blockchain privacy",
+                    "burpsuite",
+                    "c/c++",
+                    "genai for security",
+                    "gnn/cnn detection",
+                    "google cloud security",
+                    "java",
+                    "jupyter",
+                    "matplotlib",
+                    "metasploit",
+                    "microsoft azure",
+                    "nmap",
+                    "nosql",
+                    "pandas",
+                    "python",
+                    "r",
+                    "rag",
+                    "scikit-learn",
+                    "seaborn",
+                    "snort",
+                    "splunk",
+                    "sql",
+                    "wireshark"
+                ],
+                "predicted": [
+                    "anaconda",
+                    "burpsuite",
+                    "c/c++",
+                    "google cloud security",
+                    "java",
+                    "jupyter",
+                    "matplotlib",
+                    "metasploit",
+                    "microsoft azure",
+                    "nmap",
+                    "nosql",
+                    "pandas",
+                    "python",
+                    "r",
+                    "rag",
+                    "scikit-learn",
+                    "seaborn",
+                    "snort",
+                    "splunk",
+                    "sql",
+                    "wireshark"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro4",
+        "error_count": 2,
+        "errors": {
+            "YoE": {
+                "expected": "10",
+                "predicted": "13.1"
+            },
+            "skills": {
+                "expected": [
+                    "bid management",
+                    "business development",
+                    "communication",
+                    "gtm strategy",
+                    "leadership",
+                    "presales management",
+                    "problem-solving",
+                    "product sales",
+                    "sales planning & execution",
+                    "stakeholder management",
+                    "strategic account management",
+                    "teamwork",
+                    "vendor management"
+                ],
+                "predicted": [
+                    "bid management",
+                    "business development",
+                    "communication",
+                    "education",
+                    "gtm strategy",
+                    "leadership",
+                    "presales management",
+                    "problem-solving",
+                    "product sales",
+                    "sales planning & execution",
+                    "stakeholder management",
+                    "strategic account management",
+                    "teamwork",
+                    "vendor management"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro9",
+        "error_count": 2,
+        "errors": {
+            "YoE": {
+                "expected": "not provided",
+                "predicted": "2"
+            },
+            "skills": {
+                "expected": [
+                    "adaptability",
+                    "customer service",
+                    "effective team collaboration",
+                    "excellent verbal & written communication skills",
+                    "flexibility",
+                    "imaging/backups",
+                    "lan/wan troubleshooting",
+                    "laptop and desktop hardware installations",
+                    "logging tickets",
+                    "macos",
+                    "microsoft office",
+                    "mobile devices (andriod, iphone, & ipad)",
+                    "networking hardware (installs & setup)",
+                    "outlook",
+                    "patch cables",
+                    "peripherals (keyboards, usb c, mouse, printers, display)",
+                    "problem-solving",
+                    "python",
+                    "syslog",
+                    "tcp/ip protocols",
+                    "technical proficiency",
+                    "troubleshooting",
+                    "virtualization tools (hyper-v, virtualbox)",
+                    "windows 7/10 & 11 (installations & updates)"
+                ],
+                "predicted": [
+                    "adaptability",
+                    "customer service",
+                    "effective team collaboration",
+                    "excellent verbal & written communication skills",
+                    "flexibility",
+                    "imaging/backups",
+                    "lan/wan troubleshooting",
+                    "laptop and desktop hardware installations)",
+                    "logging tickets",
+                    "macos",
+                    "microsoft office",
+                    "mobile devices (andriod, iphone, & ipad)",
+                    "networking hardware (installs & setup)",
+                    "outlook",
+                    "patch cables",
+                    "peripherals (keyboards, usb c, mouse, printers, display)",
+                    "problem-solving",
+                    "python",
+                    "syslog",
+                    "tcp/ip protocols",
+                    "technical proficiency",
+                    "troubleshooting",
+                    "virtualization tools (hyper-v, virtualbox)",
+                    "windows 7/10 & 11 (installations & updates)"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro6",
+        "error_count": 1,
+        "errors": {
+            "skills": {
+                "expected": [
+                    "bash",
+                    "c++",
+                    "cassandra",
+                    "cockroachdb",
+                    "confluence",
+                    "css",
+                    "deep learning",
+                    "django",
+                    "docker",
+                    "domain generalization",
+                    "fairseq",
+                    "faiss",
+                    "flask",
+                    "git",
+                    "gremlin",
+                    "html",
+                    "janusgraph",
+                    "java",
+                    "javascript",
+                    "jira",
+                    "latex",
+                    "linux",
+                    "machine learning",
+                    "machine translation",
+                    "matlab",
+                    "matplotlib",
+                    "mongodb",
+                    "mysql",
+                    "numpy",
+                    "nuodb",
+                    "optimization",
+                    "oracle",
+                    "pandas",
+                    "prolog",
+                    "python",
+                    "pytorch",
+                    "r",
+                    "slurm",
+                    "sql",
+                    "tensorflow",
+                    "voltdb"
+                ],
+                "predicted": [
+                    "bash",
+                    "c++",
+                    "cassandra",
+                    "cockroachdb",
+                    "confluence",
+                    "css",
+                    "deep learning",
+                    "django",
+                    "docker",
+                    "domain generalization",
+                    "english (near native)",
+                    "fairseq",
+                    "faiss",
+                    "flask",
+                    "german (native)",
+                    "git",
+                    "gremlin",
+                    "html",
+                    "janusgraph",
+                    "japanese (beginner)",
+                    "java",
+                    "javascript",
+                    "jira",
+                    "latex",
+                    "linux",
+                    "machine learning",
+                    "machine translation",
+                    "matlab",
+                    "matplotlib",
+                    "mongodb",
+                    "mysql",
+                    "numpy",
+                    "nuodb",
+                    "optimization",
+                    "oracle",
+                    "pandas",
+                    "prolog",
+                    "python",
+                    "pytorch",
+                    "r",
+                    "slurm",
+                    "sql",
+                    "tensorflow",
+                    "voltdb"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro7",
+        "error_count": 1,
+        "errors": {
+            "skills": {
+                "expected": [
+                    "communication",
+                    "creativity",
+                    "empathy",
+                    "flutter",
+                    "javascript",
+                    "next.js",
+                    "node.js",
+                    "problem solving",
+                    "react",
+                    "remote collaboration",
+                    "research",
+                    "tailwind css",
+                    "typescript",
+                    "visual design"
+                ],
+                "predicted": [
+                    "flutter",
+                    "javascript",
+                    "next.js",
+                    "node.js",
+                    "react",
+                    "tailwind css",
+                    "typescript"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro8",
+        "error_count": 1,
+        "errors": {
+            "skills": {
+                "expected": [
+                    "advanced excel",
+                    "advanced in pandas",
+                    "dashboards",
+                    "databases",
+                    "exceptional oral and written communication",
+                    "matplotlib",
+                    "presentation skills",
+                    "python",
+                    "sql",
+                    "tableau"
+                ],
+                "predicted": [
+                    "advanced excel",
+                    "advanced in pandas",
+                    "dashboards",
+                    "databases",
+                    "exceptonal oral and writen communicaton",
+                    "matplotlib",
+                    "presentaton skills",
+                    "python",
+                    "sql",
+                    "tableau"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro14",
+        "error_count": 1,
+        "errors": {
+            "skills": {
+                "expected": [
+                    "ansible",
+                    "azure (key vault, blob storage)",
+                    "azure sql database",
+                    "ci/cd",
+                    "docker",
+                    "git",
+                    "github actions",
+                    "gradle",
+                    "java",
+                    "javascript",
+                    "maven",
+                    "microservice architecture",
+                    "mongodb",
+                    "mssql",
+                    "netflix eureka",
+                    "postgresql",
+                    "powershell",
+                    "python",
+                    "reactjs",
+                    "restful apis",
+                    "slf4j",
+                    "spring boot",
+                    "sql",
+                    "swagger",
+                    "system design"
+                ],
+                "predicted": [
+                    "ansible",
+                    "azure (key vault, blob storage)",
+                    "azure sql database",
+                    "c1/cd",
+                    "docker",
+                    "git",
+                    "github actions",
+                    "gradle",
+                    "java",
+                    "javascript",
+                    "maven",
+                    "microservice architecture",
+                    "mongodb",
+                    "mssql",
+                    "netflix eureka",
+                    "postgresql",
+                    "powershell",
+                    "python",
+                    "reactjs",
+                    "restful apls",
+                    "slf4j",
+                    "spring boot",
+                    "sql",
+                    "swagger",
+                    "system design"
+                ]
+            }
+        }
+    },
+    {
+        "resume": "ro18",
+        "error_count": 1,
+        "errors": {
+            "YoE": {
+                "expected": "1.3",
+                "predicted": "3"
+            }
+        }
+    }
+]
