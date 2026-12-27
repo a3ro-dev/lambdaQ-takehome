@@ -1,1 +1,3 @@
 ollama run MedAIBase/PaddleOCR-VL:0.9b
+ollama run qwen2.5:1.5b
+pip install pymupdf ollama
