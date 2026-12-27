@@ -1,62 +1,51 @@
 import pymupdf
+import pytesseract
 import ollama
 import json
-from datetime import datetime
-model = "seriouswebby/paddleocr-vl-1.6"
-def pdf_to_text(pdf_path):
-    pages = []
-    with pymupdf.open(pdf_path) as pdf:
-        for page in pdf:
-            image = page.get_pixmap(dpi=200).tobytes("png")
 
-            response = ollama.chat(
-                model=model,
-                messages=[
-                    {
-                        "role": "user",
-                        "content": "OCR:",
-                        "images": [image]
-                    }
-                ],
-                options={"temperature": 0.1}
-            )
-            pages.append(response.message.content.strip())
+from PIL import Image
+from io import BytesIO
+
+
+def pdf_to_text(path):
+    pages = []
+
+    with pymupdf.open(path) as pdf:
+        for page in pdf:
+            text = page.get_text(sort=True).strip()
+
+            if len(text) < 50:
+                pix = page.get_pixmap(dpi=300)
+                image = Image.open(BytesIO(pix.tobytes("png")))
+                text = pytesseract.image_to_string(image)
+
+            pages.append(text)
+
     return "\n\n".join(pages)
-#-----------
+
+
 def extract_fields(text):
     prompt = """
-Extract resume fields from the provided text.
+    Extract information from the resume below.
 
-FOLLOW THESE INSTRUCTIONS:
-- Preserve the original name and email exactly, including brackets.
-- Never generate an email from a placeholder.
-- For missing or placeholder names and emails, set their corresponding final fields to "not provided".
-- Extract individual skills, tools, languages and technologies.
-- Each skill must be a short phrase, not a sentence.
-- Do not include project titles or descriptions.
-- Remove duplicate skills.
-- Preserve experience ranges and qualifiers.
-- Return "not provided" if total experience cannot be determined.
+    Return JSON with these fields:
+    {
+        "name": "",
+        "email": "",
+        "YoE": "",
+        "skills": [],
+        "final_name": "",
+        "final_email": ""
+    }
 
-Example:
-"Experienced in Python, C++ and MATLAB for data processing."
+    Keep skills as individual words or short phrases.
+    Calculate experience without counting overlapping jobs twice.
+    Preserve the original name and email.
+    Use "not provided" for missing or placeholder final fields.
+    Never invent information.
 
-Correct skills:
-["Python", "C++", "MATLAB", "data processing"]
-
-Return JSON in this structure:
-
-{
-    "name": "",
-    "email": "",
-    "YoE": "",
-    "skills": [],
-    "final_name": "",
-    "final_email": ""
-}
-
-Resume:
-""" + text
+    Resume:
+    """ + text
 
     response = ollama.chat(
         model="qwen2.5:1.5b",
@@ -64,14 +53,20 @@ Resume:
         format="json",
         options={
             "temperature": 0,
-            "seed": 42
+            "num_predict": 1024,
+            "num_ctx": 4096
         }
     )
 
     return json.loads(response.message.content)
 
-if __name__ == "__main__":
+
+def main():
     text = pdf_to_text("resume/r01.pdf")
     result = extract_fields(text)
 
     print(json.dumps(result, indent=4))
+
+
+if __name__ == "__main__":
+    main()
