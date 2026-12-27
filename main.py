@@ -24,30 +24,48 @@ def pdf_to_text(pdf_path):
     return "\n\n".join(pages)
 #-----------
 def extract_fields(text):
-    prompt = f"""
-Extract the following fields from this resume:
-{{
+    prompt = """
+Extract resume fields from the provided text.
+
+FOLLOW THESE INSTRUCTIONS:
+- Preserve the original name and email exactly, including brackets.
+- Never generate an email from a placeholder.
+- For missing or placeholder names and emails, set their corresponding final fields to "not provided".
+- Extract individual skills, tools, languages and technologies.
+- Each skill must be a short phrase, not a sentence.
+- Do not include project titles or descriptions.
+- Remove duplicate skills.
+- Preserve experience ranges and qualifiers.
+- Return "not provided" if total experience cannot be determined.
+
+Example:
+"Experienced in Python, C++ and MATLAB for data processing."
+
+Correct skills:
+["Python", "C++", "MATLAB", "data processing"]
+
+Return JSON in this structure:
+
+{
     "name": "",
     "email": "",
     "YoE": "",
     "skills": [],
     "final_name": "",
     "final_email": ""
-}}
-do not invent information.
-do not double-count overlapping work experience.
-use "not provided" for missing or placeholder final fields.
-today's date {datetime.now().strftime("%Y-%m-%d")}.
-preserve explicitly stated experience ranges [current job - first job and express them as years of experience (YoE) in the final output].
+}
+
 Resume:
-{text}
-"""
+""" + text
 
     response = ollama.chat(
         model="qwen2.5:1.5b",
         messages=[{"role": "user", "content": prompt}],
         format="json",
-        options={"temperature": 0.1}
+        options={
+            "temperature": 0,
+            "seed": 42
+        }
     )
 
     return json.loads(response.message.content)
