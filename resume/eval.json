@@ -2,7 +2,7 @@
     "ro1": {
         "name": "[Full Name]",
         "email": "[Student Email]",
-        "YoE": "2-3",
+        "YoE": "0.3",
         "skills": ["Altium Designer", "Multisim", "KiCAD", "control systems", "DSP", "electronic circuit design", "components selection", "BOM management", "Python", "C++", "Verilog", "MATLAB", "data collection", "processing", "power electronics", "including", "duty cycle", "magnetic design", "harmonics", "thermal considerations"],
         "final_name": "not provided",
         "final_email": "not provided"
