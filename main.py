@@ -1,10 +1,14 @@
+import json
+import ollama
 import pymupdf
 import pytesseract
-import ollama
-import json
 
 from PIL import Image
 from io import BytesIO
+from pathlib import Path
+
+
+model = "qwen2.5:1.5b"
 
 
 def pdf_to_text(path):
@@ -24,45 +28,98 @@ def pdf_to_text(path):
     return "\n\n".join(pages)
 
 
-def extract_fields(text):
+def extract_skills(text):
     prompt = """
-    Extract information from the resume below.
+    Extract individual skills from the resume.
+    Return one skill per line.
+    Do not return sentences, headings or explanations.
 
-    Return JSON with these fields:
-    {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": [],
-        "final_name": "",
-        "final_email": ""
-    }
-
-    Keep skills as individual words or short phrases.
-    Calculate experience without counting overlapping jobs twice.
-    Preserve the original name and email.
-    Use "not provided" for missing or placeholder final fields.
-    Never invent information.
-
-    Resume:
-    """ + text
+    Example:
+    Python
+    Linux
+    Machine Learning
+    """
 
     response = ollama.chat(
-        model="qwen2.5:1.5b",
-        messages=[{"role": "user", "content": prompt}],
-        format="json",
-        options={
-            "temperature": 0,
-            "num_predict": 1024,
-            "num_ctx": 4096
-        }
+        model=model,
+        messages=[
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": text}
+        ],
+        options={"temperature": 0, "num_predict": 512}
     )
 
-    return json.loads(response.message.content)
+    skills = []
+
+    for line in response.message.content.splitlines():
+        skill = line.strip().lstrip("-* ").strip()
+
+        if skill and skill not in skills:
+            skills.append(skill)
+
+    return skills
+
+
+def extract_fields(text):
+    schema = {
+        "type": "object",
+        "properties": {
+            "name": {"type": "string"},
+            "email": {"type": "string"},
+            "YoE": {"type": "string"}
+        },
+        "required": ["name", "email", "YoE"]
+    }
+
+    prompt = """
+    Extract the candidate's name, email and total years
+    of professional experience from the resume.
+
+    Preserve names and emails exactly as written.
+    Do not count overlapping employment twice.
+    Return experience as a number or range in string format.
+    Use "not provided" if information is missing.
+    Do not invent information.
+    """
+
+    response = ollama.chat(
+        model=model,
+        messages=[
+            {"role": "system", "content": prompt},
+            {"role": "user", "content": text}
+        ],
+        format=schema,
+        options={"temperature": 0, "num_predict": 256}
+    )
+
+    result = json.loads(response.message.content)
+
+    result["skills"] = extract_skills(text)
+
+    name = result["name"]
+    email = result["email"]
+
+    if name.startswith("[") or not name.strip():
+        result["final_name"] = "not provided"
+    else:
+        result["final_name"] = name
+
+    if "@" not in email or email.startswith("["):
+        result["final_email"] = "not provided"
+    else:
+        result["final_email"] = email
+
+    return result
 
 
 def main():
-    text = pdf_to_text("resume/r01.pdf")
+    path = Path("resume/r01.pdf")
+
+    if path.suffix == ".pdf":
+        text = pdf_to_text(path)
+    else:
+        text = path.read_text(encoding="utf-8")
+
     result = extract_fields(text)
 
     print(json.dumps(result, indent=4))
