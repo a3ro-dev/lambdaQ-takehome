@@ -17,3 +17,8 @@
   - Calendar calculations are used to determine months between dates instead of relying on the LLM.
 - Added an evaluation script that can reproduce the workflow with a GROQ API key.
 - Total development time: approximately 1 hour and 30 minutes. 
+- I really wish I could run this with a local model.
+- I would also love to add a nice front end in the future.
+- A possible next step is resume scoring against a job description:
+  - Match resumes to a given job description.
+  - Use a small LLM to assess which resumes are most similar.
