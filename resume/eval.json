@@ -1,122 +1,162 @@
 {
     "ro1": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "[Full Name]",
+        "email": "[Student Email]",
+        "YoE": "2-3",
+        "skills": ["Altium Designer", "Multisim", "KiCAD", "control systems", "DSP", "electronic circuit design", "components selection", "BOM management", "Python", "C++", "Verilog", "MATLAB", "data collection", "processing", "power electronics", "including", "duty cycle", "magnetic design", "harmonics", "thermal considerations"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro2": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "Name",
+        "email": "myemail@gmail.com ",
+        "YoE": "1",
+        "skills": ["CREO", "Siemens NX", "Fusion 360", "Inventor", "Microcontrollers", "Cura", "DFM", "DFA", "Python", "C/C++", "ROS", "MATLAB", "aPriori", "Java", "Simulink", "Ansys Fluent"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro3": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "Shreya Gantayat",
+        "email": "shreyagantayat03@gmail.com ",
+        "YoE": "1",
+        "skills": ["Python", "C/C++", "Java", "R", "SQL", "NoSQL", "Wireshark", "BurpSuite", "Nmap", "Metasploit", "Snort", "Splunk", "RAG", "Pandas", "Scikit-learn", "Matplotlib", "Jupyter", "Seaborn", "Anaconda", "Microsoft Azure", "Google Cloud Security", "GenAI for Security", "GNN/CNN Detection", "Blockchain Privacy"],
+        "final_name": "Shreya Gantayat",
+        "final_email": "shreyagantayat03@gmail.com"
     },
     "ro4": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "AHMAD SAQUIB",
+        "email": "saquib.matt@gmail.com",
+        "YoE": "10",
+        "skills": ["Communication", "Leadership", "Teamwork", "Problem-solving", "Product Sales", "Stakeholder Management", "Presales Management", "GTM Strategy", "Business Development", "Sales Planning & Execution", "Strategic Account Management", "Vendor Management", "Bid Management"],
+        "final_name": "AHMAD SAQUIB",
+        "final_email": "saquib.matt@gmail.com"
     },
     "ro5": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "First Last",
+        "email": "xxxxxx@gmail.com",
+        "YoE": "5+",
+        "skills": ["JavaScript (ES6)", "React", "Redux", "Ruby on Rails", "HTML", "CSS (SASS)", "Python", "Java", "R", "SQL", "GraphQL", "Git", "Jira", "Jupyter Notebook", "Power BI", "Illustrator", "Invision", "Gephi", "Agile/Scrum", "UI/UX design", "Linux"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro6": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "Robin M. Schmidt",
+        "email": "robin.schmidt.97@web.de",
+        "YoE": "10+",
+        "skills": ["Machine Learning", "Deep Learning", "Machine Translation", "Optimization", "Domain Generalization", "Python", "Java", "JavaScript", "Bash", "Matlab", "R", "C++", "Prolog", "PyTorch", "TensorFlow", "Fairseq", "Faiss", "Slurm", "NumPy", "Flask", "Django", "Pandas", "Docker", "Git", "Linux", "SQL", "Gremlin", "Matplotlib", "HTML", "CSS", "Jira", "Confluence", "LATEX", "MySQL", "Oracle", "JanusGraph", "Cassandra", "MongoDB", "VoltDB", "NuoDB", "CockroachDB"],
+        "final_name": "Robin M. Schmidt",
+        "final_email": "robin.schmidt.97@web.de"
     },
     "ro7": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "Avirup Banerjee",
+        "email": "axios47@gmail.com",
+        "YoE": "7+",
+        "skills": ["Flutter", "React", "Next.js", "Node.js", "Javascript", "Typescript", "Tailwind css", "Research", "Visual Design", "Empathy", "Creativity", "Communication", "Remote Collaboration", "Problem Solving"],
+        "final_name": "Avirup Banerjee",
+        "final_email": "axios47@gmail.com"
     },
     "ro8": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "PERSON",
+        "email": "email@gmail.com",
+        "YoE": "6+",
+        "skills": ["SQL", "Python", "Advanced in Pandas", "Matplotlib", "Tableau", "Advanced Excel", "Databases", "Exceptional oral and written communication", "Presentation Skills", "Dashboards"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro9": {
         "name": "",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "not provided",
+        "skills": ["Adaptability", "Customer Service", "Effective Team Collaboration", "Excellent Verbal & Written Communication Skills", "Flexibility", "Technical Proficiency", "Troubleshooting", "Problem-Solving", "LAN/WAN troubleshooting", "Laptop and desktop Hardware Installations", "Networking Hardware (Installs & Setup)", "Mobile Devices (Andriod, iPhone, & iPad)", "Patch Cables", "Peripherals (keyboards, USB C, mouse, printers, display)", "Imaging/Backups", "Logging Tickets", "MacOS", "Microsoft Office", "Outlook", "Syslog", "Python", "TCP/IP Protocols", "Virtualization tools (Hyper-V, Virtualbox)", "Windows 7/10 & 11 (Installations & Updates)"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro10": {
-        "name": "",
+        "name": "Ritesh Tripathi",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "0.3",
+        "skills": ["Python", "JavaScript", "SQL", "TensorFlow", "Keras", "Scikit-learn", "NLP", "CNN", "Deep Learning", "Pandas", "NumPy", "Matplotlib", "OpenCV", "Tesseract", "EasyOCR", "NLTK", "spaCy", "Git", "Docker", "WebRTC", "Socket.io", "REST APIs", "MongoDB", "MySQL", "Django"],
+        "final_name": "Ritesh Tripathi",
+        "final_email": "not provided"
     },
     "ro11": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "NAME",
+        "email": "email",
+        "YoE": "14+",
+        "skills": ["Problem Solving", "xCode", "Google Analytics", "Wordpress", "Basecamp", "Trello", "JIRA", "HTML5", "CSS3", "Javascript", "Swift"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro12": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "FIRST LAST",
+        "email": "email@yahoo.com",
+        "YoE": "7+",
+        "skills": ["Key Account Management", "Strategic Planning", "Inspire and Motivate", "Customer Service", "Decision Making"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro13": {
         "name": "",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "0.3",
+        "skills": ["Python", "PostgreSQL", "JavaScript", "Java", "Go", "Flask", "Amazon Web Services (AWS)", "Google Cloud Platform (GCP)", "Git", "Docker", "Pandas", "NumPy", "Matplotlib", "Scikit-learn", "TensorFlow", "Tableau", "Rocketset"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro14": {
         "name": "",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "3",
+        "skills": ["Java", "JavaScript", "Python", "SQL", "Spring Boot", "ReactJS", "PostgreSQL", "MongoDB", "MSSQL", "Azure SQL Database", "RESTful APIs", "GitHub Actions", "Ansible", "Docker", "Azure (Key Vault, Blob Storage)", "PowerShell", "CI/CD", "Git", "Maven", "Gradle", "Swagger", "Netflix Eureka", "SLF4J", "System Design", "Microservice Architecture"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro15": {
         "name": "",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "4.5+",
+        "skills": ["Windows", "macOS", "Printer Setup", "Custom PC Builds", "Laptop/Desktop Repair", "BIOS Configurations", "Jira", "Zoom", "Remote Desktop", "Active Directory", "Office 365", "ServiceNow", "Azure", "NetSuite", "Wi-Fi Setup", "TCP/IP", "DNS", "HTML/CSS", "Git", "Command Line", "VS Code"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro16": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "FirstName LastName",
+        "email": "@university.edu",
+        "YoE": "1.3",
+        "skills": ["Python", "Java", "C", "C++", "JavaScript", "SQL", "R", "LLM Integration", "Prompt Engineering", "Multi-LLM Evaluation", "AI Agent Development", "MCP", "AWS (Lambda, EventBridge, DynamoDB, SSM, EC2, EBS, S3, Bedrock)", "Apache Spark", "Hadoop", "Distributed Computing", "Git", "GitHub Actions", "Claude Code"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro17": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "First Last",
+        "email": "name@email.com",
+        "YoE": "3+",
+        "skills": ["Python", "Go", "C", "Django", "FastAPI", "Open edX", "LLM Agents", "Agentic Workflows", "Model Context Protocol (MCP)", "Kubernetes", "AWS S3", "Azure DevOps", "CI/CD Pipelines", "MongoDB", "Elasticsearch", "Meilisearch", "Legacy System Modernization", "Data Migration", "Server-Sent Events (SSE)", "English (Fluent, IELTS C2)", "French (DELF B2, TCF B2)"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro18": {
         "name": "",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "1.3",
+        "skills": ["TypeScript", "Kotlin", "C#", "Go", "Java", "Python", "ASP.NET Core", "Node.js", "FastAPI", "React.js", "Next.js", "TanStack Start", "Kotlin Multiplatform", "Jetpack Compose", "XML Views", "Retrofit", "PostgreSQL", "MySQL", "MongoDB", "Docker", "Git", "Vercel", "Supabase", "Firebase", "Google Cloud", "Cloudflare", "AWS"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro19": {
         "name": "",
         "email": "",
-        "YoE": "",
-        "skills": []
+        "YoE": "6+",
+        "skills": ["Node.js", "NestJS", "TypeScript", "Microservices", "REST", "GraphQL", "TypeORM", "Python", "PostgreSQL", "Redis", "RabbitMQ", "IBM MQ", "Kafka", "MongoDB", "Rag", "Vector", "Mcp", "tool calling", "Ai Agent", "guardrail", "AWS", "Docker", "Kubernetes", "GitHub Actions", "CI/CD", "React", "Next.js"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     },
     "ro20": {
-        "name": "",
-        "email": "",
-        "YoE": "",
-        "skills": []
+        "name": "Name",
+        "email": "Email",
+        "YoE": "2+",
+        "skills": ["EnCase", "Axiom", "Cellebrite Digital Inspector", "Cellebrite UFED", "FTK Imager", "Elcomsoft", "Forensic Email Collector", "Intella", "Recon", "ICS Solo IV", "Tableau Write Blockers", "Tableau TX1", "Python", "Microsoft Office Suite", "Google Suite", "Windows OS", "Linux OS", "MacOS", "Computer Artifact Analysis", "Malware Analysis", "Virtualization", "eDiscovery", "Data Preservation"],
+        "final_name": "not provided",
+        "final_email": "not provided"
     }
 }
