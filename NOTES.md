@@ -1,0 +1,19 @@
+- Started by testing VLM and LLM approaches, but they were too slow.
+- The VLM:
+  - Generated excessively long text.
+  - Took too much time to process each page.
+  - Put disproportionate effort into tables, charts, and columns.
+- Tried a VLLM instead, but it did not produce reliable structured JSON.
+- Tested a local 1.5-billion-parameter model:
+  - It produced excessive whitespace and invalid JSON.
+  - It had weak semantic understanding.
+  - Qwen3.5 followed the system prompt too literally.
+- Downloaded sample resumes from Reddit and recorded their source links in Excel.
+- Final approach:
+  - GROQ for inference using a 120-billion-parameter OpenAI LLM.
+  - Tesseract and PyTesseract for OCR.
+- Assumptions:
+  - If a role lists “Present” as its end date, it is counted until today.
+  - Calendar calculations are used to determine months between dates instead of relying on the LLM.
+- Added an evaluation script that can reproduce the workflow with a GROQ API key.
+- Total development time: approximately 1 hour and 30 minutes. 

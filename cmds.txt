@@ -1,4 +1,9 @@
-ollama run qwen2.5:1.5b
-pip install pymupdf ollama
 sudo pacman -S tesseract tesseract-data-eng
-pip install pytesseract pymupdf pillow ollama
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+set -a
+source .env
+set +a
+python main.py resume/r03.pdf
+python evaluate.py
